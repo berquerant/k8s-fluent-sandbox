@@ -12,6 +12,7 @@
   ],
   "packageRules": [
     {
+      "groupName": "docker({{updateType}})",
       "addLabels": [
         "docker"
       ],
