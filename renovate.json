@@ -7,18 +7,7 @@
     "tests/**"
   ],
   "platformAutomerge": false,
-  "baseBranches": [
+  "baseBranchPatterns": [
     "main"
-  ],
-  "packageRules": [
-    {
-      "groupName": "docker({{updateType}})",
-      "addLabels": [
-        "docker"
-      ],
-      "matchDatasources": [
-        "docker"
-      ]
-    }
   ]
 }
