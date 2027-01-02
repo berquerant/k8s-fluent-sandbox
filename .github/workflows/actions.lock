@@ -6,3 +6,4 @@ workflows:
     '.github/workflows/ci.yml': []
     '.github/workflows/release.yml': []
     '.github/workflows/snapshot.yml': []
+    '.github/workflows/sync-snapshot.yml': []
