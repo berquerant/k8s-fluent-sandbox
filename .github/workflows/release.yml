@@ -18,6 +18,6 @@ jobs:
     permissions:
       contents: write
       packages: write
-    uses: berquerant/reusable-workflows/.github/workflows/helm-chart-release.yml@v0.15.0
+    uses: berquerant/reusable-workflows/.github/workflows/helm-chart-release.yml@b9c9ba5b9f5ef9066fb42a9ed2bc51bf904018df # v0.18.0
     with:
       helm-version: v4.3.2
